@@ -1,0 +1,9 @@
+# robots.txt for https://bereanbible.live
+# Allow everything except the guestbook API and the admin page.
+# Do NOT block /ntbt-estudio/ - chapter pages load their study notes from it.
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+
+Sitemap: https://bereanbible.live/sitemap.xml

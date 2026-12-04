@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Main pages of https://bereanbible.live. Hand-maintained: add new pages here. -->
+<!-- Left out on purpose: /bookmarks, /notes, /settings (visitor-only data) and /read/... chapter pages. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://bereanbible.live/</loc></url>
+  <url><loc>https://bereanbible.live/about</loc></url>
+  <url><loc>https://bereanbible.live/help</loc></url>
+  <url><loc>https://bereanbible.live/search</loc></url>
+  <url><loc>https://bereanbible.live/games</loc></url>
+  <url><loc>https://bereanbible.live/games/quiz</loc></url>
+  <url><loc>https://bereanbible.live/games/story-scramble</loc></url>
+  <url><loc>https://bereanbible.live/games/word-scramble</loc></url>
+  <url><loc>https://bereanbible.live/games/word-search</loc></url>
+  <url><loc>https://bereanbible.live/guestbook</loc></url>
+  <url><loc>https://bereanbible.live/support</loc></url>
+  <url><loc>https://bereanbible.live/privacy</loc></url>
+  <url><loc>https://bereanbible.live/license</loc></url>
+</urlset>
