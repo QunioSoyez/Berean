@@ -37,6 +37,8 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="theme-color" content="#FFFFFF" />
+    <!-- Counterscale tracker: served by our own Worker; no SRI hash because tracker.js changes on every Counterscale upgrade -->
+    <script id="counterscale-script" data-site-id="berean" src="https://stats.michaelbarnes.xyz/tracker.js" defer></script> <!-- nosemgrep: html.security.audit.missing-integrity.missing-integrity -->
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
       /* These styles make the body full-height */
